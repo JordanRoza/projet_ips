@@ -25,7 +25,13 @@ installer Pandes en utilisant requirements.txt : uv pip install -r requirements.
 ```
 lire le main avec uv run python main.py
 la sortie attendue est un tableau à 3 lignes (entetes, colleges, lyncées) et 6 colonnes (index, niveau, nb etablissements, ips_moyen, ips_min, ips_max)
-     niveau  etablissements  ips_moyen  ips_min  ips_max
-0  collèges             173      110.8     69.1    154.1
-1    lycées             115      112.1     69.6    153.3
+```
+
+## Résultats
+| niveau | etablissements | ips_moyen | ips_min | ips_max |
+| :--- | :---: | :---: | :---: | :---: |
+| collèges | 173 | 110.8 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 69.6 | 153.3 |
+```
+Il y a plus de collège que de lycées. L'IPS est équivalent entre les 2 types d'établissements.
 ```
