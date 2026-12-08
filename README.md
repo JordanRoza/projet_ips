@@ -1,6 +1,6 @@
 # Projet IPS
 ```
-le main.py lit les 2 fichiers data calcule pour les collèges et les lycées du Rhône: le nombre d'étableiisements, l'IPS moyen, mini et maxi
+le main.py lit les 2 fichiers data calcule pour les collèges et les lycées du Rhône: le nombre d'étableiisements, l'IPS moyen, median, mini et maxi
 ```
 
 ## Les données
@@ -24,14 +24,14 @@ installer Pandes en utilisant requirements.txt : uv pip install -r requirements.
 ## Lancer
 ```
 lire le main avec uv run python main.py
-la sortie attendue est un tableau à 3 lignes (entetes, colleges, lyncées) et 6 colonnes (index, niveau, nb etablissements, ips_moyen, ips_min, ips_max)
+la sortie attendue est un tableau à 3 lignes (entetes, colleges, lyncées) et 6 colonnes (index, niveau, nb etablissements, ips_moyen, ips_median, ips_min, ips_max)
 ```
 
 ## Résultats
-| niveau | etablissements | ips_moyen | ips_min | ips_max |
-| :--- | :---: | :---: | :---: | :---: |
-| collèges | 173 | 110.8 | 69.1 | 154.1 |
-| lycées | 115 | 112.1 | 69.6 | 153.3 |
+| niveau | etablissements | ips_moyen | ips_median | ips_min | ips_max |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| collèges | 173 | 110.8 | 110.5 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 114.7 | 69.6 | 153.3 |
 ```
-Il y a plus de collège que de lycées. L'IPS est équivalent entre les 2 types d'établissements.
+Il y a plus de collèges que de lycées. L'IPS est équivalent entre les 2 types d'établissements.
 ```
