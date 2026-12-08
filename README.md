@@ -1,0 +1,31 @@
+# Projet IPS
+```
+le main.py lit les 2 fichiers data calcule pour les collèges et les lycées du Rhône: le nombre d'étableiisements, l'IPS moyen, mini et maxi
+```
+
+## Les données
+```
+Les données sont copiées dans data.
+Le fichier ips-colleges-rhone.csv recence tous les collèges du Rhône
+Le fichier ips-lycees-rhone.csv recence tous les lycées du Rhône
+Chaque ligne représent un établissement.
+La source (DEPP, data.education.gouv.fr), la licence (Licence Ouverte 2.0)
+```
+
+## Installer
+```
+Dans C créer le dossier projets
+Créer le sous-dossier projet_ips
+Créer l'environnement virtuel avec uv venv
+Activer l'environnement virtuel avec: .venv\Scripts\activate
+installer Pandes en utilisant requirements.txt : uv pip install -r requirements.txt
+```
+
+## Lancer
+```
+lire le main avec uv run python main.py
+la sortie attendue est un tableau à 3 lignes (entetes, colleges, lyncées) et 6 colonnes (index, niveau, nb etablissements, ips_moyen, ips_min, ips_max)
+     niveau  etablissements  ips_moyen  ips_min  ips_max
+0  collèges             173      110.8     69.1    154.1
+1    lycées             115      112.1     69.6    153.3
+```
